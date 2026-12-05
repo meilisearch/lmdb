@@ -3545,7 +3545,7 @@ mdb_txn_end(MDB_txn *txn, unsigned mode)
 			pthread_mutex_destroy(&txn->mt_child_mutex);
 		free(txn);
 	}
-done:
+done: ;
 }
 
 void
